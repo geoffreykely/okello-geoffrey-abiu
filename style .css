@@ -1,0 +1,138 @@
+css
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  background: #fff;
+  color: #222;
+  line-height: 1.6;
+}
+
+.container {
+  display: flex;
+  max-width: 1024px;
+  margin: 20px auto;
+  padding: 0 15px;
+  gap: 40px;
+}
+
+.sidebar {
+  flex: 0 0 280px;
+  border: 1px solid #ccc;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 4px;
+  text-align: center;
+  height: fit-content;
+}
+
+.profile-photo {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  border: 3px solid #0077cc;
+}
+
+.sidebar h1 {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+}
+
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.info-table th,
+.info-table td {
+  padding: 6px 8px;
+  border-bottom: 1px solid #ddd;
+  vertical-align: top;
+}
+
+.info-table th {
+  width: 40%;
+  font-weight: 600;
+  color: #0077cc;
+}
+
+.main-content {
+  flex: 1;
+  max-width: 700px;
+}
+
+.main-content section {
+  margin-bottom: 30px;
+}
+
+.main-content h2 {
+  border-bottom: 2px solid #0077cc;
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+font-weight: 700;
+  color: #0077cc;
+}
+
+.main-content ul {
+  list-style: disc inside;
+  margin: 0;
+  padding: 0;
+}
+
+.main-content ul li {
+  margin-bottom: 8px;
+}
+
+a {
+  color: #0077cc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    max-width: 95%;
+  }
+
+  .sidebar {
+    margin-bottom: 30px;
+    width: 100%;
+  }
+
+  .profile-photo {
+    width: 150px;
+    height: 150px;
+  }
+}
+
+```css
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 10px;
+}
+
+.gallery img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  border: 2px solid #ccc;
+  transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+  border-color: #0077cc;
+}
+```
